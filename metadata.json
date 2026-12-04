@@ -1,0 +1,6 @@
+{
+  "name": "GlowCare Sri Lanka",
+  "description": "Botanical skincare e-commerce storefront crafted for Sri Lankan tropical skin with instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
